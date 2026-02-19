@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+*.tgz
+.env
+.DS_Store
+coverage/
+mcp-guard-audit.log
